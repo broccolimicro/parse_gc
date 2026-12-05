@@ -1,6 +1,6 @@
 NAME          = parse_gc
-DEPEND        = parse_expression parse_choy parse common
-TEST_DEPEND   = parse_expression parse_choy parse common
+DEPEND        = parse_expression parse_bok parse common
+TEST_DEPEND   = parse_expression parse_bok parse common
 COVERAGE ?= 0
 
 ifeq ($(COVERAGE),0)
